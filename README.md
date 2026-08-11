@@ -18,7 +18,7 @@ complete software systems using Python.
 ### Phase 01 — Python Fundamentals
 
 - Lecture 01 — Introduction to Programming & Python
-- Lecture 02 — Python Fundamentals
+- [Lecture 02 — Python Fundamentals](file:///e:/FlutterProjects/python-programming-batch/lectures/lecture-02-python-fundamentals/README.md)
 - Lecture 03 — Operators & Decision Making
 - Lecture 04 — Loops
 - Lecture 05 — Strings
